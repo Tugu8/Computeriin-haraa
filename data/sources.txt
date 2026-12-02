@@ -1,0 +1,16 @@
+# Туршилтын зургуудын эх сурвалж (Wikimedia Commons). Бүгдийг урт тал нь хамгийн ихдээ 1280 пиксел болгож жижигрүүлсэн.
+# файл	хуудас	зохиогч	лиценз
+room.jpg	https://commons.wikimedia.org/wiki/File:Living_room_of_a_typical_rural_house_in_northeast_Brazil.jpg	Wilfredor	CC0
+street.jpg	https://commons.wikimedia.org/wiki/File:Avenue_Saint-Denis_seen_from_the_parc_du_Bastion-de-la-Reine,_Quebec_City.jpg	Wilfredor	CC BY-SA 4.0
+corridor.jpg	https://commons.wikimedia.org/wiki/File:Long_corridor_with_someone_sitting_on_the_floor_in_the_distance_at_Marina_Bay_MRT_Station_Singapore.jpg	Basile Morin	CC BY-SA 4.0
+ulaanbaatar.jpg	https://commons.wikimedia.org/wiki/File:2024-10-18_Ulaanbaatar,_S%C3%BCkhbaatar_Square.jpg	Alexkom000	CC BY 4.0
+person.jpg	https://commons.wikimedia.org/wiki/File:Person_skiing_in_Central_Park,_NYC.jpg	Colleen Sturtevant	CC BY-SA 4.0
+road.jpg	https://commons.wikimedia.org/wiki/File:Road_in_Norway.jpg	Piotr Małecki	CC BY-SA 3.0
+ger.jpg	https://commons.wikimedia.org/wiki/File:Mongolian_Ger.jpg	Mark Fischer	CC BY-SA 2.0
+library.jpg	https://commons.wikimedia.org/wiki/File:Glass_door_of_the_library_at_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg	Basile Morin	CC BY-SA 4.0
+mirror.jpg	https://commons.wikimedia.org/wiki/File:Specchio_di_una_sala_al_piano_nobile_di_Palazzo_Lomellini_Patrone_a_Genova_con_riflesso_del_soffitto_affrescato,_settembre_2015.jpg	Angelo G. Valle	CC BY 4.0
+glass_facade.jpg	https://commons.wikimedia.org/wiki/File:Reflection_of_Parque_Cultural_Paulista_building_in_Avenida_Paulista,_Brazil.jpg	Wilfredor	CC BY-SA 4.0
+water.jpg	https://commons.wikimedia.org/wiki/File:Water_reflection_of_mountains_and_hut_in_a_paddy_field_with_blue_sky_in_Vang_Vieng,_Laos.jpg	Basile Morin	CC BY-SA 4.0
+fence.jpg	https://commons.wikimedia.org/wiki/File:Ring-tailed_lemur_looking_through_chain-link_fence_at_Cougar_Mountain_Zoological_Park.jpg	Dcoetzee	CC0
+branches.jpg	https://commons.wikimedia.org/wiki/File:Silhouette_of_bare_tree_branches_under_twilight_sky.jpg	Yitzilitt	CC BY-SA 4.0
+mural.jpg	https://commons.wikimedia.org/wiki/File:Key_of_C,_trompe_l%27oeil_mural_by_John_Pugh.jpg	John Pugh	CC BY-SA 4.0
