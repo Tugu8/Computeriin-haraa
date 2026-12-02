@@ -8,3 +8,4 @@ venv/
 weights/
 .DS_Store
 results/depth_npy/
+data/nyu/

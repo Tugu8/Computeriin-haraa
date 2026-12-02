@@ -5,3 +5,6 @@ opencv-python
 numpy
 matplotlib
 scipy
+h5py
+fsspec
+aiohttp
